@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO7GWapjk0X2HeQc8L6Q6QNuJYLCcWFCJw3IrW7_zihbsRWbVYEHPk7qWZbC4yhleT8_zmE1u9QfJwGOc2YvmSorVQSoQ_CM9QfCEorQ" alt="avatar da Fernanda" class="rounded-circle" width="150" height="150"
+            srcset="">
+        <p class="lead">Eu sou luiz_</p>
+        <h1>sou uma pagina de fã clube </h1>
+        <p>No nosso fã clube, a gente ensina código com alma e escuta Veigh no fone — porque aqui, o pensamento é computacional e o coração é musical!</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">HTML</p>
+            <p class="badge bg-secondary">CSS</p>
+            <p class="badge bg-secondary">JavaScript</p>
+            <p class="badge bg-secondary">Scratch</p>
+        </div>
+    </header>
+    <main class="container mt-5">
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b2736ac996c7c01c601a8edc08c7" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Veigh na Biblioteca: O nosso portal para o universo do Veigh, onde cada clique é uma nova descoberta!</h5>
+                        <p class="card-text">Entre livros, códigos e batidas do Veigh, nosso fã clube é onde o estilo encontra o conhecimento — com layout bonito, informação na medida e trilha sonora de respeito.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b2734dee64ae7ed8d46b9406a3c5" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Nossa jornada com o Veigh é como esse jogo: cheia de escolhas que moldam nosso futuro.
+                            Artificial</h5>
+                        <p class="card-text">No nosso universo, cada escolha molda o futuro, assim como Veigh molda nossos corações com sua arte! Venha jogar e descobrir o futuro da IA com a gente!.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://i.scdn.co/image/ab67616d0000b273625c9809f2cf96c76e3e8e33" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Nossa jornada com o Veigh é como esse jogo interativo sobre IA
+                        </h5>
+                        <p class="card-text">Nossa mente é o nosso universo, e com Veigh, a gente explora cada estrela e cada batida! 
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Veigh na Biblioteca: O nosso portal para o universo do Veigh, onde cada clique é uma nova descoberta!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Nossa 'Biblioteca Veigh' é uma página web feita com todo o carinho em HTML e CSS, onde reunimos os livros que mais tocam o coração da nossa família veigh. Aqui, você vai encontrar as obras que inspiram o nosso artista favorito, com detalhes sobre autor, ano e onde garantir o seu exemplar para embarcar nessa jornada literária que também inspira o Veigh!</p>
+                    <p>Imagine nosso fã-clube como um site incrível, feito especialmente para celebrar o Veigh! A estrutura dele é como o esqueleto da nossa página, onde organizamos todas as nossas homenagens, notícias e momentos especiais. É o HTML que garante que tudo esteja no lugar certo, desde as fotos mais épicas até as novidades quentinhas sobre o nosso ídolo.</p>
+                    <p>O HTML estrutura o site começando com um cabeçalho que exibe o nome do nosso fã-clube. Em seguida, uma área principal (.container) explica tudo sobre o nosso propósito e mostra as novidades e conteúdos do Veigh em uma seção dinâmica (.conteudo-veigh). Cada item importante (como um novo lançamento ou notícia) ganha seu espaço individual (.item-veigh), exibindo imagens, detalhes e links relevantes. O site é responsivo, ou seja, fica perfeito em qualquer tela, seja no celular ou no computador, graças à meta tag viewport e um layout flexível.</p>
+                    <p>O CSS é o coração do nosso fã-clube, dando vida à página com as cores vibrantes que lembram o estilo do Veigh. Usamos variáveis para que tudo fique no tom certo, e a fonte, trazida direto do Google Fonts, traz aquela vibe única que a gente ama. Os botões são interativos, convidando você a explorar cada cantinho do nosso universo.</p>
+                    <img src="https://i.scdn.co/image/ab67616d0000b2736ac996c7c01c601a8edc08c7" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/minhas-leituras/">Ver projeto ao vivo</a>
+                    <a href="https://github.com/femascheti/minhas-leituras">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Veigh na Biblioteca: O nosso portal para o universo do Veigh, onde cada clique é uma nova descoberta!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Nosso fã-clube do Veigh é uma comunidade vibrante, construída com HTML para organizar as informações essenciais sobre o artista, como sua biografia, discografia e notícias mais recentes. O CSS entra em cena para dar vida a tudo isso, com um visual moderno e impactante que reflete a energia do Veigh, desde as cores que usamos até a forma como as fotos e vídeos são exibidos. É tudo pensado para que você, fã, se sinta imerso no universo dele!
+                    </p>
+                    <p>O HTML é a base que organiza toda a informação sobre o Veigh em nosso fã-clube. Ele define as seções essenciais, como a página inicial que dá as boas-vindas, a área de notícias e atualizações, a galeria de fotos e vídeos exclusivos, e a seção onde vocês, fãs, podem compartilhar suas mensagens e depoimentos. Cada elemento é pensado para destacar o universo do Veigh e facilitar a navegação.</p>
+                    <p>O HTML organiza as informações no fã-clube do Veigh. No topo, temos um cabeçalho com o nome do nosso ídolo. A seção principal, que chamamos de .container, apresenta o objetivo do fã-clube e agrupa as novidades e conteúdos sobre o Veigh em uma área flexível chamada .livros (pensando em como cada "obra" dele nos encanta!). Cada novidade é apresentada em seu próprio espaço, o .livro, exibindo uma foto bacana, detalhes importantes e um link para você conferir mais. E para que todos possam ver, o site se adapta a qualquer tela, seja no celular ou no computador, graças ao meta tag viewport e ao layout flexível.</p>
+                    <p>No nosso fã-clube do Veigh, os scripts JavaScript são a alma do site! Eles são como a batida que embala as músicas do nosso ídolo. Temos módulos que geram nomes aleatórios para os fãs, criam as perguntas mais quentes sobre o Veigh e definem toda a lógica do jogo – como começar a diversão, apresentar as enquetes e processar suas respostas certeiras.
+                    </p>
+                    <img src="https://i.scdn.co/image/ab67616d0000b2734dee64ae7ed8d46b9406a3c5" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/tecnicas-computacionais-refletindo-sobre-ia/">Ver projeto ao
+                        vivo</a>
+                    <a href="https://github.com/femascheti/tecnicas-computacionais-refletindo-sobre-ia">Ver código do
+                        projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Minha Biblioteca: Uma Webpage Personalizada</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O CSS deixa a página com a nossa cara! Usamos variáveis para as cores que combinam com a vibe do Veigh, a fonte que a gente curte e botões que dão aquele toque especial. A combinação de HTML e CSS é o que torna nosso espaço online acessível e super bonito, sem precisar de nada complicado. Nosso foco é que todo fã se sinta bem-vindo e à vontade para explorar tudo sobre o Veigh, com uma tipografia e cores que criam a atmosfera perfeita.</p>
+                    <p>No nosso fã-clube do Veigh, cada "ator" (seja uma notícia, uma foto ou um vídeo) tem seus scripts que definem como ele vai interagir com vocês, fãs! Assim como em um show, quando a música (ou o evento) começa, tudo se desenrola.
+
+                        Ao clicar em um post, por exemplo, vocês podem "receber" uma nova informação, como um trecho inédito de uma música, um vídeo dos bastidores, ou detalhes sobre um show. Isso pode mudar a "cena" da página, mostrar o Veigh em movimento, ou destacar uma mensagem especial para vocês. É como se cada clique abrisse uma nova porta para o universo do nosso artista favorito!</p>
+                    <p>A importância das ferramentas como os blocos de código visual do Scratch é que elas tornam o pensamento computacional e a exploração de conceitos científicos acessíveis e envolventes para fãs do Veigh de todas as idades. A forma como criamos cenários vibrantes, movimentos dinâmicos e diálogos interativos transforma a experiência, fazendo com que cada fã se sinta parte ativa desse universo, em vez de apenas um espectador. É assim que a gente conecta a galera de um jeito único com o que o Veigh representa!
+
+
+
+
+
+                    </p>
+                    <img src="https://i.scdn.co/image/ab67616d0000b273625c9809f2cf96c76e3e8e33" alt="Projeto 3" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/951732825/">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-5">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/femascheti">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2024. Produzido por Fernanda Mascheti</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
